@@ -1,0 +1,10 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract close-up illustration of a pour-over dripper with steam">
+<rect width="400" height="400" fill="#24331F"/>
+<path d="M 130 110 L 270 110 L 220 200 L 180 200 Z" fill="#F6EFDD"/>
+<circle cx="200" cy="230" r="6" fill="#F6EFDD"/>
+<circle cx="200" cy="260" r="5" fill="#F6EFDD" opacity="0.6"/>
+<path d="M 150 300 L 250 300 L 236 360 Q 200 372 164 360 Z" fill="none" stroke="#C68A28" stroke-width="9"/>
+<path d="M 160 306 L 240 306 L 228 354 Q 200 364 172 354 Z" fill="#2B2118"/>
+<path d="M 165 90 C 152 65 175 48 162 22" fill="none" stroke="#F3EEE3" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+<path d="M 238 90 C 225 65 248 48 235 22" fill="none" stroke="#F3EEE3" stroke-width="7" stroke-linecap="round" opacity="0.35"/>
+</svg>

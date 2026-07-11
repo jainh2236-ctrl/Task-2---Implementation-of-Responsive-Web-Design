@@ -1,0 +1,27 @@
+<svg viewBox="0 0 960 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract illustration of a coffee cup viewed from above with rising steam and scattered beans">
+<rect width="960" height="640" fill="#24331F"/>
+<circle cx="560" cy="360" r="200" fill="#F6EFDD"/>
+<circle cx="560" cy="360" r="150" fill="none" stroke="#C68A28" stroke-width="16"/>
+<circle cx="560" cy="360" r="118" fill="#2B2118"/>
+<path d="M 520 335 Q 545 305 575 325 T 615 330" fill="none" stroke="#F3EEE3" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+<path d="M 470 170 C 452 140 486 118 468 84" fill="none" stroke="#F3EEE3" stroke-width="9" stroke-linecap="round" opacity="0.75"/>
+<path d="M 555 150 C 537 118 571 96 553 60" fill="none" stroke="#F3EEE3" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+<path d="M 640 170 C 622 140 656 118 638 84" fill="none" stroke="#F3EEE3" stroke-width="9" stroke-linecap="round" opacity="0.4"/>
+<g fill="#C68A28">
+<ellipse cx="150" cy="470" rx="13" ry="7" transform="rotate(-18 150 470)"/>
+<ellipse cx="205" cy="510" rx="13" ry="7" transform="rotate(12 205 510)"/>
+<ellipse cx="120" cy="540" rx="13" ry="7" transform="rotate(30 120 540)"/>
+</g>
+<g fill="#7A2E3B">
+<ellipse cx="185" cy="440" rx="13" ry="7" transform="rotate(6 185 440)"/>
+<ellipse cx="255" cy="475" rx="13" ry="7" transform="rotate(-24 255 475)"/>
+<ellipse cx="150" cy="580" rx="13" ry="7" transform="rotate(-10 150 580)"/>
+</g>
+<g fill="#C68A28" opacity="0.85">
+<ellipse cx="810" cy="150" rx="13" ry="7" transform="rotate(-20 810 150)"/>
+<ellipse cx="855" cy="190" rx="13" ry="7" transform="rotate(15 855 190)"/>
+</g>
+<g fill="#7A2E3B" opacity="0.85">
+<ellipse cx="845" cy="120" rx="13" ry="7" transform="rotate(35 845 120)"/>
+</g>
+</svg>

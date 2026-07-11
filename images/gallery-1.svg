@@ -1,0 +1,21 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract pattern of coffee beans arranged in a grid, suggesting hand-sorting">
+<rect width="400" height="400" fill="#24331F"/>
+<g>
+<ellipse cx="80" cy="80" rx="16" ry="9" fill="#F6EFDD" transform="rotate(-15 80 80)"/>
+<ellipse cx="150" cy="70" rx="16" ry="9" fill="#C68A28" transform="rotate(20 150 70)"/>
+<ellipse cx="220" cy="85" rx="16" ry="9" fill="#7A2E3B" transform="rotate(-8 220 85)"/>
+<ellipse cx="290" cy="75" rx="16" ry="9" fill="#F6EFDD" transform="rotate(12 290 75)"/>
+<ellipse cx="90" cy="150" rx="16" ry="9" fill="#7A2E3B" transform="rotate(25 90 150)"/>
+<ellipse cx="165" cy="155" rx="16" ry="9" fill="#F6EFDD" transform="rotate(-18 165 155)"/>
+<ellipse cx="235" cy="145" rx="16" ry="9" fill="#C68A28" transform="rotate(6 235 145)"/>
+<ellipse cx="305" cy="160" rx="16" ry="9" fill="#F6EFDD" transform="rotate(-22 305 160)"/>
+<ellipse cx="75" cy="225" rx="16" ry="9" fill="#C68A28" transform="rotate(10 75 225)"/>
+<ellipse cx="155" cy="235" rx="16" ry="9" fill="#F6EFDD" transform="rotate(-12 155 235)"/>
+<ellipse cx="225" cy="220" rx="16" ry="9" fill="#7A2E3B" transform="rotate(18 225 220)"/>
+<ellipse cx="300" cy="230" rx="16" ry="9" fill="#C68A28" transform="rotate(-6 300 230)"/>
+<ellipse cx="100" cy="300" rx="16" ry="9" fill="#F6EFDD" transform="rotate(14 100 300)"/>
+<ellipse cx="175" cy="310" rx="16" ry="9" fill="#7A2E3B" transform="rotate(-20 175 310)"/>
+<ellipse cx="245" cy="300" rx="16" ry="9" fill="#F6EFDD" transform="rotate(8 245 300)"/>
+<ellipse cx="315" cy="310" rx="16" ry="9" fill="#C68A28" transform="rotate(-15 315 310)"/>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract illustration of two folded coffee bags with round labels">
+<rect width="400" height="400" fill="#24331F"/>
+<g>
+<path d="M 110 130 L 230 130 L 240 320 Q 170 340 100 320 Z" fill="#7A2E3B" opacity="0.9"/>
+<path d="M 110 130 L 140 105 L 200 105 L 230 130 Z" fill="#7A2E3B" opacity="0.9"/>
+<circle cx="170" cy="230" r="34" fill="#F6EFDD"/>
+<circle cx="170" cy="230" r="34" fill="none" stroke="#C68A28" stroke-width="3"/>
+</g>
+<g>
+<path d="M 220 160 L 320 160 L 328 330 Q 270 348 212 330 Z" fill="#F6EFDD"/>
+<path d="M 220 160 L 244 138 L 296 138 L 320 160 Z" fill="#F6EFDD"/>
+<circle cx="266" cy="255" r="30" fill="#C68A28"/>
+</g>
+</svg>

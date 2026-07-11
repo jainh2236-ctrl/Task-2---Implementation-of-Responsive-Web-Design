@@ -1,0 +1,7 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract warm ambient illustration suggesting afternoon light through the shop window">
+<rect width="800" height="400" fill="#24331F"/>
+<path d="M 250 380 C 150 320 180 160 320 120 C 460 80 560 180 500 280 C 440 380 320 420 250 380 Z" fill="#C68A28" opacity="0.85"/>
+<path d="M 480 340 C 420 300 440 220 520 210 C 600 200 640 270 590 320 C 550 360 520 370 480 340 Z" fill="#7A2E3B" opacity="0.8"/>
+<path d="M 340 150 C 330 120 355 100 345 70" fill="none" stroke="#F3EEE3" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+<path d="M 400 140 C 390 110 415 90 405 60" fill="none" stroke="#F3EEE3" stroke-width="7" stroke-linecap="round" opacity="0.35"/>
+</svg>

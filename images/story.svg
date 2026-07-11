@@ -1,0 +1,15 @@
+<svg viewBox="0 0 640 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract illustration of a pour-over dripper with coffee dripping into a cup">
+<rect width="640" height="520" fill="#24331F"/>
+<path d="M 240 120 L 400 120 L 350 220 L 290 220 Z" fill="#F6EFDD"/>
+<line x1="255" y1="140" x2="385" y2="140" stroke="#2B2118" stroke-width="4" opacity="0.35"/>
+<line x1="265" y1="165" x2="375" y2="165" stroke="#2B2118" stroke-width="4" opacity="0.3"/>
+<line x1="275" y1="190" x2="365" y2="190" stroke="#2B2118" stroke-width="4" opacity="0.25"/>
+<circle cx="320" cy="255" r="7" fill="#F6EFDD"/>
+<circle cx="320" cy="290" r="6" fill="#F6EFDD" opacity="0.7"/>
+<circle cx="320" cy="320" r="5" fill="#F6EFDD" opacity="0.5"/>
+<path d="M 250 350 L 390 350 L 372 430 Q 320 448 268 430 Z" fill="none" stroke="#C68A28" stroke-width="10"/>
+<path d="M 262 358 L 378 358 L 364 425 Q 320 440 276 425 Z" fill="#2B2118"/>
+<path d="M 390 375 C 415 375 415 400 392 400" fill="none" stroke="#C68A28" stroke-width="9" stroke-linecap="round"/>
+<path d="M 210 130 C 195 105 220 85 205 58" fill="none" stroke="#F3EEE3" stroke-width="7" stroke-linecap="round" opacity="0.4"/>
+<path d="M 430 130 C 415 105 440 85 425 58" fill="none" stroke="#F3EEE3" stroke-width="7" stroke-linecap="round" opacity="0.3"/>
+</svg>

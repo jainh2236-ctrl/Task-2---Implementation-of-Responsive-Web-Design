@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kettle &amp; Bean — Specialty Coffee Roasters</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Piazzolla:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="wordmark">Kettle <span class="amp">&amp;</span> Bean
+      <span class="tagline">Specialty Coffee Roasters</span>
+    </a>
+    <nav class="main-nav">
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navList">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list" id="navList">
+        <li><a href="#story">Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="stamp">Small-batch &middot; Since 2019</p>
+        <h1>Roasted in small batches. Brewed with intention.</h1>
+        <p class="hero-sub">We source single-origin beans directly from growers and roast them a few kilos at a time, so every cup tastes like where it came from.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">See the menu</a>
+          <a href="#visit" class="btn btn-ghost">Visit us</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <picture>
+          <source media="(min-width: 700px)" srcset="images/hero-wide.svg">
+          <img src="images/hero-tall.svg" alt="Illustration of a coffee cup from above with rising steam and scattered beans" class="hero-img">
+        </picture>
+
+        <div class="tasting-tag">
+          <p class="tag-lot">Lot No. 0426</p>
+          <p class="tag-origin">Yirgacheffe, Ethiopia</p>
+          <p class="tag-notes">Bergamot &middot; Honey &middot; Stone fruit</p>
+          <span class="tag-roast">Medium-Light Roast</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story" id="story">
+    <div class="wrap story-inner">
+      <div class="story-visual">
+        <img src="images/story.svg" alt="Illustration of a pour-over dripper with coffee dripping into a cup" class="fluid-img">
+      </div>
+      <div class="story-copy">
+        <p class="stamp">Our Story</p>
+        <h2>We buy the harvest, not the invoice.</h2>
+        <p>Kettle &amp; Bean started as a single roaster in a rented garage, tasting green coffee from farms we'd write to directly. Six years on, that hasn't changed — we still work with the same handful of growers, pay above market rate, and roast only what we can sell within the week.</p>
+        <p>No blends made to hide bad batches. No beans older than ninety days on the shelf. Just coffee, roasted honestly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <p class="stamp">Today's Brews</p>
+      <h2 class="section-heading">On the counter</h2>
+
+      <div class="menu-grid">
+
+        <article class="menu-card">
+          <div class="menu-icon" aria-hidden="true">
+            <svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+              <rect width="96" height="96" rx="14" fill="#24331F"/>
+              <path d="M 28 40 L 68 40 L 63 74 Q 48 84 33 74 Z" fill="none" stroke="#C68A28" stroke-width="5"/>
+              <path d="M 31 44 L 65 44 L 61 71 Q 48 79 35 71 Z" fill="#2B2118"/>
+              <path d="M 68 48 C 80 48 80 62 68 62" fill="none" stroke="#C68A28" stroke-width="5" stroke-linecap="round"/>
+              <path d="M 40 36 Q 48 28 56 36" fill="none" stroke="#F3EEE3" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+            </svg>
+          </div>
+          <div class="menu-copy">
+            <div class="menu-head">
+              <h3>Espresso Blend</h3>
+              <span class="price">₹180</span>
+            </div>
+            <p class="menu-meta">Brazil &amp; Colombia &middot; Washed</p>
+            <p class="menu-notes">Dark chocolate, toasted hazelnut, brown sugar</p>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-icon" aria-hidden="true">
+            <svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+              <rect width="96" height="96" rx="14" fill="#24331F"/>
+              <path d="M 30 26 L 66 26 L 54 54 L 42 54 Z" fill="#F6EFDD"/>
+              <circle cx="48" cy="62" r="3" fill="#F6EFDD"/>
+              <circle cx="48" cy="72" r="2.5" fill="#F6EFDD" opacity="0.6"/>
+              <path d="M 36 78 L 60 78 L 57 88 Q 48 92 39 88 Z" fill="none" stroke="#C68A28" stroke-width="4"/>
+            </svg>
+          </div>
+          <div class="menu-copy">
+            <div class="menu-head">
+              <h3>Pour-Over — Yirgacheffe</h3>
+              <span class="price">₹220</span>
+            </div>
+            <p class="menu-meta">Ethiopia &middot; Washed &middot; 1,900m</p>
+            <p class="menu-notes">Bergamot, honey, stone fruit</p>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-icon" aria-hidden="true">
+            <svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+              <rect width="96" height="96" rx="14" fill="#24331F"/>
+              <rect x="34" y="24" width="28" height="52" rx="6" fill="none" stroke="#F6EFDD" stroke-width="4"/>
+              <rect x="37" y="46" width="22" height="27" fill="#2B2118"/>
+              <rect x="41" y="52" width="5" height="5" fill="#F3EEE3" opacity="0.8"/>
+              <rect x="50" y="58" width="5" height="5" fill="#F3EEE3" opacity="0.6"/>
+              <line x1="66" y1="30" x2="66" y2="16" stroke="#C68A28" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="menu-copy">
+            <div class="menu-head">
+              <h3>Cold Brew Concentrate</h3>
+              <span class="price">₹250</span>
+            </div>
+            <p class="menu-meta">House Blend &middot; 18-hour steep</p>
+            <p class="menu-notes">Dark cocoa, molasses, low acidity</p>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-icon" aria-hidden="true">
+            <svg viewBox="0 0 96 96" xmlns="http://www.w3.org/2000/svg">
+              <rect width="96" height="96" rx="14" fill="#24331F"/>
+              <path d="M 30 32 L 66 32 L 70 76 Q 48 86 26 76 Z" fill="#F6EFDD"/>
+              <path d="M 30 32 L 36 22 L 60 22 L 66 32 Z" fill="#F6EFDD"/>
+              <circle cx="48" cy="58" r="12" fill="#C68A28"/>
+            </svg>
+          </div>
+          <div class="menu-copy">
+            <div class="menu-head">
+              <h3>Whole Bean Bag — Sumatra</h3>
+              <span class="price">₹520</span>
+            </div>
+            <p class="menu-meta">Sumatra &middot; Natural &middot; 250g</p>
+            <p class="menu-notes">Cedar, dark fruit, earthy finish</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="wrap">
+      <p class="stamp">Behind the Roast</p>
+      <h2 class="section-heading">A few frames from the roastery</h2>
+
+      <div class="gallery-grid">
+        <figure class="g-item g-wide"><img src="images/gallery-2.svg" alt="Abstract illustration of a roasting drum in motion" loading="lazy"><figcaption>The roaster in motion</figcaption></figure>
+        <figure class="g-item"><img src="images/gallery-1.svg" alt="Abstract pattern of hand-sorted coffee beans" loading="lazy"><figcaption>Sorting by hand</figcaption></figure>
+        <figure class="g-item"><img src="images/gallery-3.svg" alt="Abstract close-up illustration of a pour-over dripper" loading="lazy"><figcaption>The morning pour</figcaption></figure>
+        <figure class="g-item"><img src="images/gallery-4.svg" alt="Abstract illustration of a cupping table with tasting bowls" loading="lazy"><figcaption>Cupping table</figcaption></figure>
+        <figure class="g-item"><img src="images/gallery-5.svg" alt="Abstract illustration of folded coffee bean bags" loading="lazy"><figcaption>Fresh off the line</figcaption></figure>
+        <figure class="g-item g-wide"><img src="images/gallery-6.svg" alt="Abstract warm illustration of afternoon light in the shop" loading="lazy"><figcaption>Golden hour at the counter</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="visit" id="visit">
+    <div class="wrap visit-inner">
+      <div class="visit-details">
+        <p class="stamp">Visit the Roastery</p>
+        <h2>Come stand by the roaster.</h2>
+        <dl class="visit-list">
+          <div><dt>Address</dt><dd>14 Kiln Road, Industrial Lane</dd></div>
+          <div><dt>Hours</dt><dd>Tue&ndash;Sun, 8am&ndash;6pm &middot; Closed Mondays</dd></div>
+          <div><dt>Phone</dt><dd>+91 98765 43210</dd></div>
+        </dl>
+      </div>
+
+      <form class="visit-form" action="#" method="post">
+        <p class="stamp">Get Our Weekly Roast Notes</p>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+        </div>
+        <div class="form-row">
+          <label for="message">Message <span class="optional">(optional)</span></label>
+          <textarea id="message" name="message" rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Sign me up</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-brand">Kettle &amp; Bean</p>
+    <ul class="footer-links">
+      <li><a href="#story">Story</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <p class="footer-copy">&copy; 2026 Kettle &amp; Bean Roasters. Demo site for a responsive-design exercise.</p>
+  </div>
+</footer>
+
+<script>
+  const navToggle = document.getElementById('navToggle');
+  const navList = document.getElementById('navList');
+  navToggle.addEventListener('click', () => {
+    const isOpen = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+  navList.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', false);
+    });
+  });
+</script>
+</body>
+</html>

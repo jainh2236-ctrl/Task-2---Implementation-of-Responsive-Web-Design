@@ -1,0 +1,16 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract illustration of a cupping table with a row of small bowls for tasting coffee">
+<rect width="400" height="400" fill="#24331F"/>
+<g>
+<circle cx="90" cy="200" r="42" fill="#F6EFDD"/>
+<circle cx="90" cy="200" r="27" fill="#2B2118"/>
+<circle cx="170" cy="220" r="42" fill="#F6EFDD"/>
+<circle cx="170" cy="220" r="27" fill="#2B2118"/>
+<circle cx="250" cy="195" r="42" fill="#F6EFDD"/>
+<circle cx="250" cy="195" r="27" fill="#2B2118"/>
+<circle cx="325" cy="225" r="42" fill="#F6EFDD"/>
+<circle cx="325" cy="225" r="27" fill="#2B2118"/>
+</g>
+<circle cx="90" cy="200" r="27" fill="none" stroke="#C68A28" stroke-width="4" opacity="0.7"/>
+<circle cx="250" cy="195" r="27" fill="none" stroke="#C68A28" stroke-width="4" opacity="0.7"/>
+<path d="M 60 300 C 140 320 260 320 340 296" fill="none" stroke="#7A2E3B" stroke-width="3" opacity="0.5" stroke-dasharray="2 10" stroke-linecap="round"/>
+</svg>
